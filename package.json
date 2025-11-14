@@ -1,0 +1,29 @@
+{
+  "name": "telegram-rhyme-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for finding Russian word rhymes",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "rhyme",
+    "russian"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1",
+    "mongoose": "^7.5.0",
+    "node-telegram-bot-api": "^0.63.0",
+    "openai": "^6.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
